@@ -54,6 +54,7 @@ This feature makes it easier for the user to get real time guidance about using 
 * **Location based and motion sensing apps:** 
 Today’s Smartphones have the ability to sense location, and some, even motion, via several different positioning methods. Knowing the location of a person (usually within a few meters) becomes very useful to businesses, as they can send personalized and relevant information regarding services, places of interest, shopping and so on. It is helpful in geo-tagging, vehicle navigation (evinced by the popularity of Google Maps), and so on. A combination of ultrasonic beacons, Wi-Fi, and geo-magnetic technology etc. help in determining location. Motion sensing apps are crucial in security, power saving and games, with the biggest use being in anti-theft apps. We can definitely hope to see more apps using location and motion sensing in the long run if not in the immediate future.
 
+In short, finding a right company with the right technical skills is really important- if you're looking for a right [web application development company India](http://acodez.in/web-development) or a mobile app development agency, just check out their technical skills as well their portfolio and make a final decision based on the merits. Don't go for the cheapest one, just look for the vendor who provides the most value for money option.
 
 
 
